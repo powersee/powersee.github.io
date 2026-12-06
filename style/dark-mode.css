@@ -1,0 +1,133 @@
+/* Follow the visitor's operating-system appearance preference. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    color: #d6d9df;
+    background-color: #17191d;
+  }
+
+  .left-aside,
+  .right-aside .right-nav,
+  .header,
+  .navbar-header.fixed-header {
+    background-color: #202329;
+  }
+
+  .left-aside,
+  .right-aside .right-nav,
+  .header,
+  .item,
+  .article h2,
+  .article .otherLink,
+  .otherLink {
+    border-color: #383d46;
+  }
+
+  .left-aside {
+    box-shadow: -1px 1px 6px rgba(0, 0, 0, 0.45);
+  }
+
+  .left-aside .face-img img {
+    background-color: #30343c;
+    box-shadow: 0 0 5px #111318;
+  }
+
+  .right-nav li a,
+  .item a,
+  .article .title,
+  .article .content p,
+  .article .content strong,
+  .article .content ul li,
+  .article .content ol li,
+  .otherLink,
+  .otherLink a,
+  .leftAside .hoverShow a:link,
+  .leftAside .hoverShow a {
+    color: #d6d9df;
+  }
+
+  .search,
+  .info li,
+  .article-title .article-info li,
+  .article .image-caption {
+    color: #a4abb7;
+  }
+
+  .header,
+  .header a {
+    color: #b1b8c4;
+  }
+
+  .search .input-search,
+  .search input,
+  .category li a,
+  .page-nav .page-number,
+  .page-nav .extend,
+  .page-nav .space {
+    color: #d6d9df;
+    background-color: #252930;
+    border-color: #454b56;
+  }
+
+  .search .search-result-box {
+    background-color: #252930;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  }
+
+  .search .search-result-box #search-result li {
+    border-color: #383d46;
+  }
+
+  .article .content blockquote {
+    background-color: #252930;
+    border-left-color: #49be38;
+  }
+
+  .article .content code {
+    color: #f19ab0;
+    background-color: #30252b;
+  }
+
+  .article .content table,
+  .article .content th,
+  .article .content td {
+    border-color: #454b56;
+  }
+
+  .article .content th {
+    background-color: #252930;
+  }
+
+  .article .content img {
+    border-color: #454b56;
+  }
+
+  .article .content .overdue-remind {
+    color: #e7d4aa;
+    background-color: #342d20;
+  }
+
+  .article .support-author,
+  .leftAside,
+  .footer {
+    color: #d6d9df;
+    background-color: #202329;
+    border-color: #383d46;
+  }
+
+  .footer .info a {
+    color: #d6d9df;
+  }
+
+  .article .otherLink a:hover {
+    color: #ffffff;
+  }
+
+  .article figure.highlight {
+    color: #d6d9df;
+    background-color: #252930;
+  }
+}

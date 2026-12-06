@@ -9,7 +9,24 @@
   <link href="https://powersee.github.io/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, powersee</rights>
   <title>Powersee的博客</title>
-  <updated>2026-08-02T02:25:23.155Z</updated>
+  <updated>2026-12-06T05:32:09.662Z</updated>
+  <entry>
+    <author>
+      <name>powersee</name>
+    </author>
+    <category term="Mac" scheme="https://powersee.github.io/tags/Mac/"/>
+    <content>
+      <![CDATA[<p>在 Mac 上面，安装 <a href="https://github.com/sbarex/SourceCodeSyntaxHighlight">Syntax Highlight</a> 这个 APP 之后，就可以使用空格键，来预览很多代码文件了，例如 Go Swift……</p><p>不装这个插件，默认的空格键预览，什么都看不到。</p><p>但是，这个预览界面，最底部，会有一段 「buy me a coffee」 的广告。</p><p>它是可以关闭掉的，不过位置比较隐蔽。</p><p>打开 APP 进入设置</p><p><img src="/img/2026/syntax-highlight-settings-1.webp" alt="syntax-highlight-settings-1"></p><p>左下方空荡荡的，需要在 Mac 的顶部菜单里，勾选上 「Show advance settings」</p><p><img src="/img/2026/syntax-highlight-settings-2.webp" alt="syntax-highlight-settings-2"></p><p>然后就可以看到下方，有一个「Show about info」的开关了，关闭就可以了。</p><p><img src="/img/2026/syntax-highlight-settings-3.webp" alt="syntax-highlight-settings-3"></p>]]>
+    </content>
+    <id>https://powersee.github.io/2026/12/Syntax-Highlight-ad/</id>
+    <link href="https://powersee.github.io/2026/12/Syntax-Highlight-ad/"/>
+    <published>2026-12-06T05:26:26.000Z</published>
+    <summary>
+      <![CDATA[<p>在 Mac 上面，安装 <a href="https://github.com/sbarex/SourceCodeSyntaxHighlight">Syntax Highlight</a> 这个 APP 之后，就可以使用空格键，来预览很多代码文件了，例如 Go Swift…]]>
+    </summary>
+    <title>Syntax Highlight 插件如何关闭广告</title>
+    <updated>2026-12-06T05:32:09.662Z</updated>
+  </entry>
   <entry>
     <author>
       <name>powersee</name>
@@ -369,23 +386,5 @@
     </summary>
     <title>在 Windows 的搜狗输入法中，输出直角引号「」</title>
     <updated>2024-09-09T03:20:46.502Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>powersee</name>
-    </author>
-    <category term="Mac" scheme="https://powersee.github.io/tags/Mac/"/>
-    <content>
-      <![CDATA[<p>从我了解 markdown 距今也好几年了，目前主力的笔记工具，是付费软件 Typora，它默认新建的文档，就是 md 结尾的 markdown 文件。</p><p>这种语言给文本设置格式的时候，得使用英文的标点符号。因此经常需要按 shift 键来切换中英状态。</p><p>比如说，我现在用中文打字中，然后需要用到引用块，那么需要打出 &gt; 这个符号，因此需要先切换为英文，打出大于号 &gt; 然后再切换回中文，继续打字。</p><p>不过目前我找到了一个还不错的解决方案——「让输入法在中文状态下，某些按键打出的是英文标点符号」。</p><p>其实直接在中文状态下，使用全英文标点符号，是最简单的解决方案。但是我不打算用这种，因为平时常用的逗号和句号这些，还是用中文的全角符号，看起来比较美观。</p><p>平时我常用的格式，就是一二三级标题，手动输入是 <code>#</code>，不过我很少手动，设置标题用快捷键就行。cmd + 1 这样。</p><p>还有就是 <code>代码</code> 和</p><blockquote><p>引用</p></blockquote><p>这两种格式，我之前一般都是切换到英文状态下，来输入 <code>`</code> 和 <code>&gt;</code> 的。</p><p>而现在，我不需要按 shift 键来切换了。因为在 Mac 的搜狗输入法里，有一个「符号替换」功能。</p><p><img src="/img/2024/Punctuation-replace.webp" alt="Punctuation-replace"></p><p>里面默认就有几条规则，我们可以点击左下角的 + 来新建规则。</p><p><img src="/img/2024/replace-2.jpg" alt="replace-2"></p><p>它会出现两个输入框，第一个只能用英文输入法来输入字符，第二个就可以用中文。</p><p>我是这么操作的：</p><ol><li>第一个框，按一下波浪键，第二个框，切换到英文状态，按一下波浪键。</li><li>第一个框，按 shift + 大于号键，也就是输入一个大于号。第二个框，切换到英文状态，同样输入一个大于号 &gt;。</li></ol><p>然后就 OK 了。</p><p>其实我觉得它这里的逻辑是可以优化一下的，让第一个框，也可以输入中文标点，会比较直观一些。</p><p>这样操作之后呢，我就没法打出 <code>》</code> 这个右书名号了。不过不重要，我基本没怎么使用过这个符号。</p><p>如果真要打出来，也是可以的，按快捷键 <code>Ctrl + shift + e</code> 就可以呼出「符号菜单」，在里面找就行。</p><p><img src="/img/2024/mac-sougou-fuhao.webp" alt="mac-sougou-fuhao"></p>]]>
-    </content>
-    <id>https://powersee.github.io/2024/09/mac-sougou-zh-en/</id>
-    <link href="https://powersee.github.io/2024/09/mac-sougou-zh-en/"/>
-    <published>2024-09-08T14:51:44.000Z</published>
-    <summary>
-      <![CDATA[<p>从我了解 markdown 距今也好几年了，目前主力的笔记工具，是付费软件 Typora，它默认新建的文档，就是 md 结尾的 markdown 文件。</p>
-<p>这种语言给文本设置格式的时候，得使用英文的标点符号。因此经常需要按 shift 键来切换中英状态。</p>]]>
-    </summary>
-    <title>写 markdown 时中英文切换频繁？Mac 版搜狗输入法的解决方案</title>
-    <updated>2024-09-08T15:05:09.792Z</updated>
   </entry>
 </feed>
