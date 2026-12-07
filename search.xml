@@ -4,6 +4,25 @@
   
     
     <entry>
+      <title>再见 vim，微软 edit 真不错👍🏻</title>
+      <link href="/2026/12/ms-edit/"/>
+      <url>/2026/12/ms-edit/</url>
+      
+        <content type="html"><![CDATA[<p>微软出品的一款命令行编辑器，特点是支持用鼠标来操作。</p><p><img src="/img/2026/edit.webp" alt="edit"></p><p>当然也支持快捷键，和大多数软件一样，Ctrl + S 保存。所以完全不用学习就能用，非常方便。</p><p>开源在 GitHub 上面，star 数量差不多 15k。</p><p><a href="https://github.com/microsoft/edit">microsoft&#x2F;edit: We all edit.</a></p><p>我在 Windows 和 Mac 上面都安装了，日常改个配置文件什么的，也不用去打开 vim 和 nano 了。</p>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> Linux </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>Syntax Highlight 插件如何关闭广告</title>
       <link href="/2026/12/Syntax-Highlight-ad/"/>
       <url>/2026/12/Syntax-Highlight-ad/</url>
