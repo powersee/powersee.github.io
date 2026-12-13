@@ -4,6 +4,44 @@
   
     
     <entry>
+      <title>System Informer 开启深色模式</title>
+      <link href="/2026/12/system-informer-dark/"/>
+      <url>/2026/12/system-informer-dark/</url>
+      
+        <content type="html"><![CDATA[<p>在软件的左上角点击「Options」进入设置<br><img src="/img/2026/infomer-dark-theme-setting.png" alt="infomer-dark-theme-setting"><br>在 General 里面，把 「Enable theme support（experimental）」前面的开关勾选上，然后重启软件，就可以看到黑色的 System Informer 了。<br><img src="/img/2026/infomer-dark-theme.png" alt="infomer-dark-theme"></p>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> 随笔 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>fresh 开源终端编辑器</title>
+      <link href="/2026/12/fresh/"/>
+      <url>/2026/12/fresh/</url>
+      
+        <content type="html"><![CDATA[<p>又是一款可以在终端里使用的编辑器，同样也支持鼠标点击。<br><a href="https://getfresh.dev/">https://getfresh.dev/</a><br><img src="/img/2026/pasted-image-1796627621698.png" alt="image"><br>目前看好像和 edit 也差不多。<br>如果直接执行 <code>fresh .</code><br>那么就会打开当前目录，可以当 vscode 来使用。<br><img src="/img/2026/pasted-image-1796627947247.png" alt="image"><br>还可以开一个 shell 在右下角<br><img src="/img/2026/pasted-image-1796628098140.png" alt="image"></p><p>点开 <a href="https://github.com/sinelaw/fresh">GitHub</a> 链接，果然是 Rust 写的，而且我不知道什么时候，已经关注它了。</p><p>目前 2026年12月7日 的 star 数量是 9.7k</p>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> 随笔 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>再见 vim，微软 edit 真不错👍🏻</title>
       <link href="/2026/12/ms-edit/"/>
       <url>/2026/12/ms-edit/</url>

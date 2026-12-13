@@ -9,7 +9,41 @@
   <link href="https://powersee.github.io/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, powersee</rights>
   <title>Powersee的博客</title>
-  <updated>2026-12-07T15:55:35.512Z</updated>
+  <updated>2026-12-13T00:31:42.360Z</updated>
+  <entry>
+    <author>
+      <name>powersee</name>
+    </author>
+    <category term="随笔" scheme="https://powersee.github.io/tags/%E9%9A%8F%E7%AC%94/"/>
+    <content>
+      <![CDATA[<p>在软件的左上角点击「Options」进入设置<br><img src="/img/2026/infomer-dark-theme-setting.png" alt="infomer-dark-theme-setting"><br>在 General 里面，把 「Enable theme support（experimental）」前面的开关勾选上，然后重启软件，就可以看到黑色的 System Informer 了。<br><img src="/img/2026/infomer-dark-theme.png" alt="infomer-dark-theme"></p>]]>
+    </content>
+    <id>https://powersee.github.io/2026/12/system-informer-dark/</id>
+    <link href="https://powersee.github.io/2026/12/system-informer-dark/"/>
+    <published>2026-12-13T00:28:37.000Z</published>
+    <summary>
+      <![CDATA[<p>在软件的左上角点击「Options」进入设置<br><img src="/img/2026/infomer-dark-theme-setting.png" alt="infomer-dark-theme-setting"><br>在 General 里面，把 「Enable]]>
+    </summary>
+    <title>System Informer 开启深色模式</title>
+    <updated>2026-12-13T00:31:42.360Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>powersee</name>
+    </author>
+    <category term="随笔" scheme="https://powersee.github.io/tags/%E9%9A%8F%E7%AC%94/"/>
+    <content>
+      <![CDATA[<p>又是一款可以在终端里使用的编辑器，同样也支持鼠标点击。<br><a href="https://getfresh.dev/">https://getfresh.dev/</a><br><img src="/img/2026/pasted-image-1796627621698.png" alt="image"><br>目前看好像和 edit 也差不多。<br>如果直接执行 <code>fresh .</code><br>那么就会打开当前目录，可以当 vscode 来使用。<br><img src="/img/2026/pasted-image-1796627947247.png" alt="image"><br>还可以开一个 shell 在右下角<br><img src="/img/2026/pasted-image-1796628098140.png" alt="image"></p><p>点开 <a href="https://github.com/sinelaw/fresh">GitHub</a> 链接，果然是 Rust 写的，而且我不知道什么时候，已经关注它了。</p><p>目前 2026年12月7日 的 star 数量是 9.7k</p>]]>
+    </content>
+    <id>https://powersee.github.io/2026/12/fresh/</id>
+    <link href="https://powersee.github.io/2026/12/fresh/"/>
+    <published>2026-12-12T14:59:25.000Z</published>
+    <summary>
+      <![CDATA[<p>又是一款可以在终端里使用的编辑器，同样也支持鼠标点击。<br><a href="https://getfresh.dev/">https://getfresh.dev/</a><br><img src="/img/2026/pasted-image-179662762169]]>
+    </summary>
+    <title>fresh 开源终端编辑器</title>
+    <updated>2026-12-13T00:32:46.404Z</updated>
+  </entry>
   <entry>
     <author>
       <name>powersee</name>
@@ -350,42 +384,5 @@
     </summary>
     <title>迁移 fathom 到另一台服务器</title>
     <updated>2024-12-05T06:19:02.645Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>powersee</name>
-    </author>
-    <category term="qnap" scheme="https://powersee.github.io/tags/qnap/"/>
-    <content>
-      <![CDATA[<p>我的 NAS 是威联通 TS-451D，它的正面有一个 USB 接口，不知什么时候开始，通过这个接口连接移动硬盘，无法成功挂载。</p><p><img src="/img/2024/can't-mount.webp" alt="can&#39;t-mount"></p><p>如图所示，会提示：<strong>磁盘群组无法被挂载或识别。</strong></p><p>但是它可以识别到硬盘的容量，而且我试过插一个 U 盘上去，可以正常挂载。按理说这个口应该没问题才对，搞不懂。</p><p>难道是我的硬盘有问题？但是我连接电脑却是可以正常读取的。于是，我把移动硬盘，连接到 NAS 后面的 USB 口，然后，就可以正常读写了。</p><p><img src="/img/2024/mount.webp" alt="mount"></p><p>也是挺奇怪的，我试了好几块硬盘，都是前面的 USB 口，可以识别到硬盘容量，但是没法挂载。使用后面的 USB 口就正常。</p><p>难道是前面的 USB 口现在供电不足了？所以连接 U 盘可以，移动硬盘不行？不清楚，本文仅仅记录一下。</p>]]>
-    </content>
-    <id>https://powersee.github.io/2024/10/qnap-mount-fail/</id>
-    <link href="https://powersee.github.io/2024/10/qnap-mount-fail/"/>
-    <published>2024-10-28T07:49:57.000Z</published>
-    <summary>
-      <![CDATA[<p>我的 NAS 是威联通 TS-451D，它的正面有一个 USB 接口，不知什么时候开始，通过这个接口连接移动硬盘，无法成功挂载。</p>
-<p><img src="/img/2024/can't-mount.webp" alt="can&#39;t-mount"></p>]]>
-    </summary>
-    <title>威联通 qnap 外接硬盘挂载失败记录</title>
-    <updated>2024-10-28T07:51:33.360Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>powersee</name>
-    </author>
-    <category term="Mac" scheme="https://powersee.github.io/tags/Mac/"/>
-    <content>
-      <![CDATA[<p>最近在看漫画，需要经常使用到 pgdn 这颗按键，来切换到下一页。</p><p>但是它在键盘的顶部，我的手需要伸长去按。于是我现在的需求，就是想把键盘右下角，小键盘区域的回车键，映射到 pgdn 上。</p><p>当我按下小键盘的回车键，效果就相当于按下 pgdn。</p><p>然后我就发现了这个软件 <a href="https://github.com/pqrs-org/Karabiner-Elements">Karabiner-Elements</a></p><p>在 GitHub 上面有 18.7 k 的 star，只有 Mac 版本。</p><blockquote><p>Supported systems</p><ul><li>macOS 15 Sequoia<ul><li>Both Intel-based Macs 和 Apple Silicon Macs</li></ul></li><li>macOS 14 Sonoma<ul><li>Both Intel-based Macs 和 Apple Silicon Macs</li></ul></li><li>macOS 13 Ventura<ul><li>Both Intel-based Macs 和 Apple Silicon Macs</li></ul></li></ul></blockquote><p><img src="/img/2024/Karabiner-Elements.webp" alt="Karabiner-Elements"></p><p>应用下载后打开，如上图这样设置一下，就可以实现我的目的了。</p>]]>
-    </content>
-    <id>https://powersee.github.io/2024/10/Karabiner-Elements/</id>
-    <link href="https://powersee.github.io/2024/10/Karabiner-Elements/"/>
-    <published>2024-10-19T07:01:28.000Z</published>
-    <summary>
-      <![CDATA[<p>最近在看漫画，需要经常使用到 pgdn 这颗按键，来切换到下一页。</p>
-<p>但是它在键盘的顶部，我的手需要伸长去按。于是我现在的需求，就是想把键盘右下角，小键盘区域的回车键，映射到 pgdn 上。</p>
-<p>当我按下小键盘的回车键，效果就相当于按下 pgdn。</]]>
-    </summary>
-    <title>Mac 上的开源键盘映射应用——Karabiner-Elements</title>
-    <updated>2024-10-19T07:02:01.342Z</updated>
   </entry>
 </feed>
